@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOODLE RAMPAGE</title>
+  <link rel="stylesheet" href="noodle_rampage.css" />
+</head>
+<body>
+<div class="wrapper">
+
+  <div class="title">Noodle Rampage</div>
+  <div class="subtitle">The hunger is real &bull; The noodle is eternal</div>
+
+  <div class="hud">
+    <div class="hud-item">Score<span id="score">0</span></div>
+    <div class="hud-item">Best<span id="best">0</span></div>
+    <div class="hud-item">Length<span id="length">1</span></div>
+    <div class="hud-item">Combo<span id="combo">x1.0</span></div>
+  </div>
+
+  <div class="canvas-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="overlay" id="overlay">
+      <h2 class="ready" id="overlayTitle">NOODLE RAMPAGE</h2>
+      <p id="overlayMsg">Eat dumplings. Grow huge. Regret nothing.</p>
+      <p class="final-score hidden" id="finalScore"></p>
+
+      <div class="name-entry hidden" id="nameEntry">
+        <p class="name-prompt">You cracked the top 10 — enter your name:</p>
+        <div class="name-row">
+          <input type="text" id="playerName" maxlength="20" placeholder="Your name"
+                 autocomplete="off" spellcheck="false" />
+          <button class="submit-btn" id="submitName">OK</button>
+        </div>
+      </div>
+
+      <div class="leaderboard hidden" id="leaderboardEl">
+        <div class="lb-title">Top 10</div>
+        <ol id="scoreList"></ol>
+      </div>
+
+      <button class="play-btn" id="playBtn">PLAY</button>
+      <p style="font-size:0.68rem;color:rgba(255,255,255,0.25);letter-spacing:0.15em">ARROW KEYS / WASD</p>
+    </div>
+  </div>
+
+  <div class="timer-bar-container">
+    <span>Hot</span>
+    <div class="timer-bar-track"><div class="timer-bar-fill" id="foodTimerFill"></div></div>
+    <span>Cold</span>
+  </div>
+
+  <div class="speed-bar-container">
+    <span>Speed</span>
+    <div class="speed-bar-track"><div class="speed-bar-fill" id="speedBar"></div></div>
+    <span>MAX</span>
+  </div>
+
+  <div class="dpad">
+    <button class="btn-up"    data-dir="UP">▲</button>
+    <button class="btn-left"  data-dir="LEFT">◀</button>
+    <button class="btn-right" data-dir="RIGHT">▶</button>
+    <button class="btn-down"  data-dir="DOWN">▼</button>
+  </div>
+
+  <div class="controls-hint">Arrow keys / WASD &bull; P to pause</div>
+
+</div>
+
+<button class="mute-btn" id="muteBtn" title="Toggle music">&#9834;</button>
+
+<script src="noodle_rampage.js"></script>
+</body>
+</html>
